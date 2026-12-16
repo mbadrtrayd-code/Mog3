@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خدمات | تصميم مواقع إلكترونية</title>
+<meta name="description" content="خدمات: تصميم مواقع إلكترونية للشركات. الخرطوم - شرق النيل.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{cairo:['Cairo','sans-serif']},colors:{ink:'#0f0d08',ink2:'#1b170c',gold:'#c9961a',gold2:'#f2c94c',cream:'#fbf7ec'}}}};
+</script>
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Cairo',sans-serif;color:#16130d}
+.gold-grad{background:linear-gradient(135deg,#a97c0f,#f2c94c 50%,#c9961a)}
+.stars{background-image:radial-gradient(#f2c94c 1.2px,transparent 1.5px),radial-gradient(#c9961a 1px,transparent 1.5px);background-size:46px 46px,70px 70px;background-position:0 0,23px 31px}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;border-radius:12px;padding:.75rem 1.5rem;transition:.2s;cursor:pointer}
+.btn-gold{background:#c9961a;color:#0f0d08}.btn-gold:hover{background:#f2c94c}
+.card{background:#fff;border:1px solid #efe4c4;border-radius:18px;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px -14px rgba(201,150,26,.5)}
+.chip{border:1px solid #d9c892;border-radius:99px;padding:.3rem 1rem;font-weight:600;font-size:.9rem;background:#fff;cursor:pointer}
+.chip.on{background:#c9961a;border-color:#c9961a;color:#0f0d08}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #f2c94c;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body class="bg-white">
+
+<header class="sticky top-0 z-50 bg-ink text-white border-b border-gold/30">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-3">
+      <img src="logo.png" alt="شعار خدمات" class="h-10 w-10 object-contain">
+      <span class="font-black text-xl text-gold2">خدمات</span>
+    </a>
+    <ul id="menu" class="hidden md:flex gap-6 text-sm font-semibold">
+      <li><a class="hover:text-gold2" href="#home">الرئيسية</a></li>
+      <li><a class="hover:text-gold2" href="#about">من نحن</a></li>
+      <li><a class="hover:text-gold2" href="#services">خدماتنا</a></li>
+      <li><a class="hover:text-gold2" href="#works">أعمالنا</a></li>
+      <li><a class="hover:text-gold2" href="#reviews">آراء العملاء</a></li>
+      <li><a class="hover:text-gold2" href="#contact">اتصل بنا</a></li>
+    </ul>
+    <div class="flex items-center gap-2">
+      <a href="#contact" class="btn btn-gold !py-2 !px-4 text-sm">تواصل معنا</a>
+      <button id="menuBtn" class="md:hidden p-2" aria-label="القائمة"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<section id="home" class="relative overflow-hidden bg-ink text-white">
+  <div class="absolute inset-0 stars opacity-20"></div>
+  <div class="relative max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="inline-block text-sm font-semibold text-gold2 border border-gold/50 rounded-full px-4 py-1 mb-5">تصميم مواقع إلكترونية</span>
+      <h1 class="text-4xl md:text-5xl font-black leading-tight">موقع احترافي <span class="text-gold2">يمثّل شركتك</span> أفضل تمثيل</h1>
+      <p class="mt-5 text-lg text-neutral-300 max-w-md">نصمّم مواقع إلكترونية عربية سريعة ومتجاوبة مع الهاتف والكمبيوتر، جاهزة للنشر.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#contact" class="btn btn-gold">تواصل معنا</a>
+        <a href="#services" class="btn border-2 border-gold2 text-gold2 hover:bg-gold2 hover:text-ink">استكشف خدماتنا</a>
+      </div>
+    </div>
+    <div class="flex justify-center">
+      <div class="relative"><div class="absolute -inset-6 rounded-full bg-gold/20 blur-3xl"></div>
+      <img src="logo.png" alt="شعار خدمات" class="relative w-60 md:w-80 drop-shadow-2xl"></div>
+    </div>
+  </div>
+  <div class="relative border-t border-gold/20 bg-ink2">
+    <div class="max-w-6xl mx-auto px-4 py-6">
+      <p class="text-center text-gold2 text-sm font-bold mb-3">ما تحصل عليه مع كل موقع</p>
+      <div class="flex flex-wrap justify-center gap-x-10 gap-y-2 text-neutral-300 font-semibold">
+        <span>📱 متجاوب مع الجوال</span><span>⚡ سريع التحميل</span><span>🇸🇩 عربي RTL</span><span>💬 زر واتساب</span><span>🔎 جاهز لمحركات البحث</span>
+      </div>
+    </div>
+  </div>
+  <div class="h-1 gold-grad"></div>
+</section>
+
+<section id="about" class="py-16 bg-cream">
+  <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+    <div class="card p-8 text-center bg-white"><div class="text-7xl">💻</div><p class="mt-3 font-bold text-lg">من الفكرة إلى موقع يعمل</p></div>
+    <div>
+      <span class="text-xs font-bold bg-gold/15 text-gold rounded-full px-3 py-1">من نحن</span>
+      <h2 class="text-3xl font-black mt-3">خدمات: نبني حضورك على الإنترنت</h2>
+      <p class="mt-3 text-neutral-600">نختص بتصميم المواقع الإلكترونية. نستمع لما تحتاجه شركتك، ونسلّمك موقعاً واضحاً وجميلاً يسهّل على عملائك التواصل معك.</p>
+      <ul class="mt-5 space-y-2 font-semibold">
+        <li>✔ تصميم يعكس هوية شركتك وشعارها</li>
+        <li>✔ يعمل على كل الأجهزة</li>
+        <li>✔ تسليم في الموعد المتفق عليه</li>
+        <li>✔ تواصل مباشر عبر الواتساب</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-center">خدماتنا</h2>
+    <p class="text-center text-neutral-600 mt-2">كل ما يحتاجه موقعك ليبدأ</p>
+    <div class="w-16 h-1 gold-grad mx-auto mt-3 rounded"></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
+      <div class="card p-6"><div class="w-12 h-12 gold-grad rounded-xl grid place-items-center text-2xl">🏢</div><h3 class="font-bold text-lg mt-4">تصميم مواقع شركات</h3><p class="text-sm text-neutral-600 mt-1">موقع رسمي يعرّف بشركتك وخدماتها.</p></div>
+      <div class="card p-6"><div class="w-12 h-12 gold-grad rounded-xl grid place-items-center text-2xl">🛒</div><h3 class="font-bold text-lg mt-4">تصميم متاجر إلكترونية</h3><p class="text-sm text-neutral-600 mt-1">متجر يعرض منتجاتك ويستقبل الطلبات.</p></div>
+      <div class="card p-6"><div class="w-12 h-12 gold-grad rounded-xl grid place-items-center text-2xl">🎯</div><h3 class="font-bold text-lg mt-4">صفحات هبوط</h3><p class="text-sm text-neutral-600 mt-1">صفحة واحدة مركّزة لإطلاق خدمة أو عرض.</p></div>
+      <div class="card p-6"><div class="w-12 h-12 gold-grad rounded-xl grid place-items-center text-2xl">📱</div><h3 class="font-bold text-lg mt-4">مواقع متجاوبة</h3><p class="text-sm text-neutral-600 mt-1">تصميم يتكيّف مع الهاتف والتابلت والكمبيوتر.</p></div>
+      <div class="card p-6"><div class="w-12 h-12 gold-grad rounded-xl grid place-items-center text-2xl">🎨</div><h3 class="font-bold text-lg mt-4">تصميم الهوية البصرية للموقع</h3><p class="text-sm text-neutral-600 mt-1">ألوان وخطوط منسجمة مع شعارك.</p></div>
+      <div class="card p-6"><div class="w-12 h-12 gold-grad rounded-xl grid place-items-center text-2xl">🚀</div><h3 class="font-bold text-lg mt-4">النشر والإطلاق</h3><p class="text-sm text-neutral-600 mt-1">نرفع موقعك على الإنترنت ليكون جاهزاً للزوار.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="stats" class="relative bg-ink text-white py-14 overflow-hidden">
+  <div class="absolute inset-0 stars opacity-10"></div>
+  <div class="relative max-w-5xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-5 text-center">
+    <div class="border border-gold/30 rounded-2xl py-6"><div class="text-4xl font-black text-gold2"><span data-c="6">0</span></div><div class="mt-1 font-semibold">خدمات</div></div>
+    <div class="border border-gold/30 rounded-2xl py-6"><div class="text-4xl font-black text-gold2"><span data-c="3">0</span></div><div class="mt-1 font-semibold">خطوات حتى الإطلاق</div></div>
+    <div class="border border-gold/30 rounded-2xl py-6"><div class="text-4xl font-black text-gold2"><span data-c="100">0</span>٪</div><div class="mt-1 font-semibold">متجاوب مع الجوال</div></div>
+    <div class="border border-gold/30 rounded-2xl py-6"><div class="text-4xl font-black text-gold2"><span data-c="100">0</span>٪</div><div class="mt-1 font-semibold">عربي RTL</div></div>
+  </div>
+</section>
+
+<section id="works" class="py-16 bg-cream">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-center">أحدث أعمالنا</h2>
+    <p class="text-center text-neutral-600 mt-2">نماذج توضيحية لأنواع المواقع</p>
+    <div class="flex flex-wrap justify-center gap-2 mt-6" id="filters">
+      <button class="chip on" data-f="all">الكل</button>
+      <button class="chip" data-f="corp">شركات</button>
+      <button class="chip" data-f="store">متاجر</button>
+      <button class="chip" data-f="landing">صفحات هبوط</button>
+    </div>
+    <div class="grid md:grid-cols-3 gap-5 mt-8" id="works-grid">
+      <article class="card overflow-hidden" data-k="corp"><div class="h-32 gold-grad grid place-items-center text-5xl">🏢</div><div class="p-5"><span class="text-xs font-bold text-gold">شركات</span><h3 class="font-bold mt-1">موقع شركة خدمات لوجستية</h3></div></article>
+      <article class="card overflow-hidden" data-k="store"><div class="h-32 bg-ink grid place-items-center text-5xl">🛒</div><div class="p-5"><span class="text-xs font-bold text-gold">متاجر</span><h3 class="font-bold mt-1">متجر ملابس إلكتروني</h3></div></article>
+      <article class="card overflow-hidden" data-k="landing"><div class="h-32 gold-grad grid place-items-center text-5xl">🎯</div><div class="p-5"><span class="text-xs font-bold text-gold">صفحات هبوط</span><h3 class="font-bold mt-1">صفحة إطلاق خدمة جديدة</h3></div></article>
+      <article class="card overflow-hidden" data-k="corp"><div class="h-32 bg-ink grid place-items-center text-5xl">🏗️</div><div class="p-5"><span class="text-xs font-bold text-gold">شركات</span><h3 class="font-bold mt-1">موقع شركة مقاولات</h3></div></article>
+      <article class="card overflow-hidden" data-k="store"><div class="h-32 gold-grad grid place-items-center text-5xl">🍯</div><div class="p-5"><span class="text-xs font-bold text-gold">متاجر</span><h3 class="font-bold mt-1">متجر منتجات غذائية</h3></div></article>
+      <article class="card overflow-hidden" data-k="landing"><div class="h-32 bg-ink grid place-items-center text-5xl">🎓</div><div class="p-5"><span class="text-xs font-bold text-gold">صفحات هبوط</span><h3 class="font-bold mt-1">صفحة تسجيل في دورة</h3></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-center">آراء العملاء</h2>
+    <p class="text-center text-neutral-600 mt-2">ماذا يقولون عن العمل معنا</p>
+    <div class="grid md:grid-cols-3 gap-5 mt-10">
+      <div class="card p-6"><div class="text-gold text-4xl leading-none">“</div><p class="text-sm text-neutral-700">استلمت موقعي في الموعد، وشكله أفضل مما توقعت.</p><div class="text-gold mt-3">★★★★★</div><div class="font-bold">عميل تجريبي</div></div>
+      <div class="card p-6"><div class="text-gold text-4xl leading-none">“</div><p class="text-sm text-neutral-700">الموقع يعمل بسلاسة على الجوال وبدأ العملاء يتواصلون معي عبر الواتساب.</p><div class="text-gold mt-3">★★★★★</div><div class="font-bold">عميلة تجريبية</div></div>
+      <div class="card p-6"><div class="text-gold text-4xl leading-none">“</div><p class="text-sm text-neutral-700">تعامل راقٍ واستجابة سريعة لكل التعديلات.</p><div class="text-gold mt-3">★★★★★</div><div class="font-bold">عميل تجريبي</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="py-16 bg-cream">
+  <div class="max-w-5xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-center">اتصل بنا</h2>
+    <p class="text-center text-neutral-600 mt-2">أخبرنا عن موقعك وسنردّ عليك عبر الواتساب</p>
+    <div class="grid md:grid-cols-2 gap-6 mt-8">
+      <div class="card p-6">
+        <input id="fName" class="w-full border border-[#e5d8b0] rounded-xl px-4 py-3" placeholder="الاسم الكامل">
+        <input id="fPhone" class="w-full mt-3 border border-[#e5d8b0] rounded-xl px-4 py-3" placeholder="رقم الهاتف">
+        <textarea id="fMsg" rows="3" class="w-full mt-3 border border-[#e5d8b0] rounded-xl px-4 py-3" placeholder="ما نوع الموقع الذي تريده؟"></textarea>
+        <button id="sendWa" class="btn btn-gold w-full justify-center mt-3">أرسل عبر واتساب</button>
+      </div>
+      <div class="card p-6 space-y-4">
+        <div><div class="text-gold font-bold text-sm">الهاتف</div><a href="tel:+249908628091" dir="ltr" class="font-semibold">0908628091</a></div>
+        <div><div class="text-gold font-bold text-sm">هاتف آخر</div><a href="tel:097766552" dir="ltr" class="font-semibold">097766552</a></div>
+        <div><div class="text-gold font-bold text-sm">واتساب</div><a href="https://wa.me/249908628091" target="_blank" rel="noopener" class="font-semibold">راسلنا مباشرة</a></div>
+        <div><div class="text-gold font-bold text-sm">العنوان</div><div class="font-semibold">الخرطوم - شرق النيل</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-ink text-neutral-300">
+  <div class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-3 gap-8">
+    <div>
+      <div class="flex items-center gap-3"><img src="logo.png" alt="شعار خدمات" class="h-12 w-12 object-contain"><span class="font-black text-xl text-white">خدمات</span></div>
+      <p class="text-sm mt-3">تصميم مواقع إلكترونية.</p>
+    </div>
+    <div>
+      <h4 class="font-bold text-gold2 mb-3">روابط سريعة</h4>
+      <ul class="space-y-2 text-sm"><li><a class="hover:text-gold2" href="#about">من نحن</a></li><li><a class="hover:text-gold2" href="#services">خدماتنا</a></li><li><a class="hover:text-gold2" href="#works">أعمالنا</a></li><li><a class="hover:text-gold2" href="#contact">اتصل بنا</a></li></ul>
+    </div>
+    <div>
+      <h4 class="font-bold text-gold2 mb-3">اتصل بنا</h4>
+      <ul class="space-y-2 text-sm"><li dir="ltr" class="text-right">0908628091</li><li dir="ltr" class="text-right">097766552</li><li>الخرطوم - شرق النيل</li></ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10 text-center text-xs py-4">جميع الحقوق محفوظة © خدمات ٢٠٢٦</div>
+</footer>
+
+<script>
+const menu=document.getElementById('menu'),base='hidden md:flex gap-6 text-sm font-semibold';
+document.getElementById('menuBtn').onclick=()=>{menu.className=menu.classList.contains('hidden')?'flex flex-col absolute top-16 inset-x-0 bg-ink p-4 gap-3 text-sm font-semibold':base};
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.className=base}));
+
+document.querySelectorAll('#filters .chip').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('#filters .chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+  document.querySelectorAll('#works-grid article').forEach(c=>{c.style.display=(b.dataset.f==='all'||c.dataset.k===b.dataset.f)?'':'none'});
+});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,t=+el.dataset.c;let n=0;const s=setInterval(()=>{n+=Math.max(1,Math.ceil(t/30));if(n>=t){n=t;clearInterval(s)}el.textContent=n},40);io.unobserve(el)}),{threshold:.5});
+document.querySelectorAll('span[data-c]').forEach(el=>io.observe(el));
+
+document.getElementById('sendWa').onclick=()=>{
+  const t=`السلام عليكم، أتواصل معكم من موقع خدمات.\nالاسم: ${fName.value.trim()}\nالهاتف: ${fPhone.value.trim()}\nالطلب: ${fMsg.value.trim()}`;
+  window.open('https://wa.me/249908628091?text='+encodeURIComponent(t),'_blank');
+};
+</script>
+</body>
+</html>
